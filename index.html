@@ -323,6 +323,44 @@ section{padding:88px 0}
 .stepper button{width:32px;height:32px;border:0;background:transparent;color:var(--fg);font-size:18px;font-weight:800}.stepper button:hover{background:var(--card)}.stepper span{min-width:26px;text-align:center;font-weight:800}
 .prod .add{width:100%;text-align:center}
 .sw button{width:30px;height:30px;transition:transform .15s}.sw button:hover{transform:scale(1.15)}
+
+/* PLA didáctico */
+.cyc{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin:6px 0 34px;counter-reset:cy}
+.cy{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:18px 12px 16px;text-align:center}
+.cy .em{font-size:34px;line-height:1;display:block;margin-bottom:8px}
+.cy b{display:block;font:800 14px Unbounded,sans-serif;margin-bottom:4px}.cy span.t{display:block;color:var(--mut);font-size:13px;line-height:1.45}
+.cy:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:42px;z-index:2;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:13px}
+.cy:last-child{border-color:#1fa84a;box-shadow:0 10px 30px #1fa84a22}
+@media(max-width:980px){.cyc{grid-template-columns:repeat(3,1fr)}.cy:nth-child(3)::after{display:none}}
+@media(max-width:560px){.cyc{grid-template-columns:repeat(2,1fr)}.cy:nth-child(2n)::after{display:none}}
+.bio{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-bottom:34px;align-items:start}
+@media(max-width:860px){.bio{grid-template-columns:1fr}}
+.bio h3,.dgbox h3{font-size:20px;margin-bottom:14px}
+.fact{display:flex;gap:14px;margin-bottom:14px}.fact i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:800 16px Unbounded,sans-serif;font-style:normal;color:#fff;background:linear-gradient(135deg,#25d366,#0b8a3c)}
+.fact p{margin:0;color:var(--mut)}.fact b{color:var(--fg)}
+.note{background:var(--bg);border:2px dashed var(--gold);border-radius:22px;padding:22px}
+.note h3{font-size:18px}.note ul{margin:0;padding-left:20px;color:var(--mut);display:grid;gap:8px}.note li b{color:var(--fg)}
+.dgbox{background:var(--bg);border:1px solid var(--line);border-radius:26px;padding:24px;margin-bottom:34px}
+.dgb{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.dgb button{padding:9px 16px;border-radius:999px;border:2px solid var(--fg);background:var(--bg);color:var(--fg);font-weight:800;font-size:14px}
+.dgb button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.dgbar{height:18px;border-radius:999px;background:var(--card);border:1px solid var(--line);overflow:hidden;margin:6px 0 4px}
+.dgbar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#d91023,#ffb400,#25d366);transition:width .6s ease}
+.dgl{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);font-weight:700}
+#dgo{margin:14px 0 0;min-height:76px}#dgo b{display:block;font-size:17px;margin-bottom:4px}#dgo span{color:var(--mut)}
+.cmpw{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--bg);margin-bottom:34px}
+.cmp{width:100%;min-width:600px;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{font:800 14px Unbounded,sans-serif;background:var(--card)}
+.cmp tbody th{font-weight:800;white-space:nowrap}
+.cmp td.pla{background:color-mix(in srgb,#25d366 12%,transparent);font-weight:600}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.sub{font:800 12px Unbounded,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.gal{columns:4 210px;column-gap:14px}
+.gf{break-inside:avoid;margin:0 0 14px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg);transition:transform .25s,box-shadow .25s}
+.gf:hover{transform:translateY(-4px);box-shadow:0 16px 36px #0003}
+.gf img{display:block;width:100%;height:auto;cursor:zoom-in}
+.gf figcaption{padding:10px 14px;font-weight:700;font-size:13.5px}
 .gh{grid-column:1/-1;font:800 20px Unbounded,sans-serif;margin:18px 0 -4px;display:flex;align-items:center;gap:12px}.gh::before{content:"";width:10px;height:26px;border-radius:4px;background:var(--red)}
 .empty2{display:grid;gap:10px;justify-items:center;text-align:center;padding:48px 20px;border:2px dashed var(--line);border-radius:24px}.empty2 span{color:var(--mut)}
 .qv{border:0;padding:0;border-radius:28px;background:var(--bg);color:var(--fg);width:min(900px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;box-shadow:0 30px 90px #000a}
@@ -395,11 +433,11 @@ header.sc .nav{height:54px}.nav{transition:height .25s}
 <header>
 <div class="wrap nav">
 <a class="logo" href="#top"><span>astraly.pe</span></a>
-<nav id="nav"><a class="h" href="#filamentos">Filamentos</a><a class="h" href="#catalogo">Catálogo</a><a class="h" href="#porque">Por qué 3D</a><a class="h" href="#envios">Envíos</a><a class="h" href="#personalizado">A medida</a>
+<nav id="nav"><a class="h" href="#filamentos">Filamentos</a><a class="h" href="#catalogo">Catálogo</a><a class="h" href="#porque">Por qué 3D</a><a class="h" href="#pla">Por qué PLA</a><a class="h" href="#envios">Envíos</a><a class="h" href="#personalizado">A medida</a>
 <div class="dd"><button type="button" class="ddb h" id="ddb" aria-expanded="false">Juegos ▾</button><div class="ddm" id="ddm"><a href="#juego">The Stickman Game</a><a href="#naves">Filament Space</a><a href="#buscar">Busca el Filamento</a><a href="#zombies">Filament Zombies</a></div></div>
 <button class="cartbtn" id="mute" aria-label="Activar o silenciar sonido">🔊</button><button class="cartbtn" id="bgmbtn" type="button" aria-label="Música de fondo" aria-pressed="false" title="Música de fondo">♪</button><button class="cartbtn" id="openCart" aria-label="Abrir carrito">Carrito (<span id="cc">0</span>)</button><button class="burger" id="burger" type="button" aria-label="Menú" aria-expanded="false">☰</button></nav>
 </div>
-<div class="mnav" id="mnav"><a href="#filamentos">Filamentos</a><a href="#catalogo">Catálogo</a><a href="#porque">Por qué 3D</a><a href="#envios">Envíos</a><a href="#personalizado">A medida</a><a href="#juego">The Stickman Game</a><a href="#naves">Filament Space</a><a href="#buscar">Busca el Filamento</a><a href="#zombies">Filament Zombies</a></div>
+<div class="mnav" id="mnav"><a href="#filamentos">Filamentos</a><a href="#catalogo">Catálogo</a><a href="#porque">Por qué 3D</a><a href="#pla">Por qué PLA</a><a href="#galeria">Galería</a><a href="#envios">Envíos</a><a href="#personalizado">A medida</a><a href="#juego">The Stickman Game</a><a href="#naves">Filament Space</a><a href="#buscar">Busca el Filamento</a><a href="#zombies">Filament Zombies</a></div>
 </header>
 
 <main id="top">
@@ -484,6 +522,82 @@ header.sc .nav{height:54px}.nav{transition:height .25s}
 <div class="wc"><div class="ic">★</div><div><h3>Detalle y acabado</h3><p>Capas finas, colores vivos y formas imposibles de lograr con métodos tradicionales.</p></div></div>
 <div class="wc"><div class="ic">✔</div><div><h3>Hecho en Perú</h3><p>Compras local, hablas directo con quien imprime tu pieza.</p></div></div>
 </div>
+</div></section>
+
+<section id="pla" class="alt-bg"><div class="wrap">
+<span class="eb">Material · PLA</span><h2>¿Por qué debería comprar productos hechos con PLA?</h2>
+<p class="lead">El PLA (ácido poliláctico) es un bioplástico hecho a partir de plantas, no de petróleo. Mira cómo nace, por qué se considera un material biodegradable y qué debes saber antes de elegirlo.</p>
+
+<p class="sub">Del campo a tu pieza</p>
+<div class="cyc">
+<div class="cy rv"><span class="em">🌽</span><b>1. Plantas</b><span class="t">Maíz, caña de azúcar o yuca: recursos renovables que se vuelven a cultivar.</span></div>
+<div class="cy rv"><span class="em">🧪</span><b>2. Fermentación</b><span class="t">Los azúcares del vegetal se fermentan y se obtiene ácido láctico.</span></div>
+<div class="cy rv"><span class="em">🧵</span><b>3. Filamento</b><span class="t">El ácido láctico se une en cadenas (polímero) y se forma el hilo de PLA.</span></div>
+<div class="cy rv"><span class="em">🖨️</span><b>4. Impresión 3D</b><span class="t">Se funde a unos 190–220 °C y se deposita capa por capa.</span></div>
+<div class="cy rv"><span class="em">🏠</span><b>5. Uso</b><span class="t">Tu pieza dura años en interiores: decoración, soportes, llaveros, figuras.</span></div>
+<div class="cy rv"><span class="em">🌱</span><b>6. Compostaje</b><span class="t">Al final de su vida, en compost industrial vuelve a agua, CO₂ y materia orgánica.</span></div>
+</div>
+
+<div class="bio">
+<div>
+<h3>¿Por qué el PLA es un muy buen material biodegradable?</h3>
+<div class="fact rv"><i>1</i><p><b>Viene de recursos renovables.</b> En vez de petróleo, parte del almidón y los azúcares de plantas que se pueden volver a sembrar.</p></div>
+<div class="fact rv"><i>2</i><p><b>Los microorganismos pueden “comérselo”.</b> Con calor y humedad, el agua rompe sus cadenas en trozos pequeños (ácido láctico) y bacterias y hongos los consumen.</p></div>
+<div class="fact rv"><i>3</i><p><b>Termina en cosas naturales.</b> En compostaje industrial se convierte en agua, dióxido de carbono y materia orgánica, mientras que muchos plásticos de petróleo pueden tardar siglos en degradarse.</p></div>
+<div class="fact rv"><i>4</i><p><b>Se imprime con menos energía y olor.</b> Funde a menor temperatura que otros plásticos, deforma menos y huele suave al imprimir.</p></div>
+<div class="fact rv"><i>5</i><p><b>Se imprime solo lo necesario.</b> La fabricación aditiva crea la pieza capa por capa, con menos sobrantes que cortar o moldear.</p></div>
+</div>
+<aside class="note rv">
+<h3>Te lo decimos con honestidad</h3>
+<ul>
+<li><b>Biodegradable no significa que se deshaga en tu repisa.</b> Necesita calor (≈58–60 °C), humedad y microorganismos a la vez; por eso tu pieza dura años en uso normal.</li>
+<li><b>Funciona mejor en compostaje industrial.</b> En compost casero, tierra, basura común o mar se degrada muy despacio, así que nunca la botes al campo o al mar.</li>
+<li><b>En Perú aún hay pocas plantas de compostaje industrial.</b> Por eso lo mejor es darle larga vida: reutilízala, regálala o repárala.</li>
+<li><b>Tiene límites de uso.</b> Se ablanda sobre 55–60 °C (no la dejes en un auto al sol) y no recomendamos contacto directo con alimentos.</li>
+</ul>
+</aside>
+</div>
+
+<div class="dgbox rv">
+<h3>Prueba: ¿dónde se degrada el PLA y qué tan rápido?</h3>
+<div class="dgb" id="dgb" role="group" aria-label="Lugar de degradación">
+<button type="button" data-dg="ind" aria-pressed="true">Compostaje industrial</button>
+<button type="button" data-dg="cas" aria-pressed="false">Compost casero</button>
+<button type="button" data-dg="tie" aria-pressed="false">Tierra o basura común</button>
+<button type="button" data-dg="mar" aria-pressed="false">Mar o agua</button>
+</div>
+<div class="dgl"><span>Muy lento</span><span>Velocidad de degradación</span><span>Más rápido</span></div>
+<div class="dgbar" aria-hidden="true"><i id="dgi"></i></div>
+<p id="dgo" aria-live="polite"></p>
+</div>
+
+<p class="sub">PLA frente a plásticos derivados del petróleo</p>
+<div class="cmpw rv"><table class="cmp">
+<thead><tr><th></th><th>PLA (lo que usamos)</th><th>ABS, PETG y similares</th></tr></thead>
+<tbody>
+<tr><th>Origen</th><td class="pla">Vegetal y renovable (maíz, caña, yuca)</td><td>Petróleo, recurso no renovable</td></tr>
+<tr><th>Al final de su vida</th><td class="pla">Compostable en condiciones industriales</td><td>Puede tardar siglos en degradarse</td></tr>
+<tr><th>Temperatura al imprimir</th><td class="pla">Más baja (≈190–220 °C)</td><td>Más alta (≈230–260 °C)</td></tr>
+<tr><th>Olor al imprimir</th><td class="pla">Suave, ligeramente dulce</td><td>Más fuerte, sobre todo el ABS</td></tr>
+<tr><th>Detalle y acabado</th><td class="pla">Muy bueno, casi sin deformaciones</td><td>Más propenso a deformarse</td></tr>
+<tr><th>Resistencia al calor</th><td class="pla">Baja: se ablanda sobre 55–60 °C</td><td>Mayor: aguanta más calor</td></tr>
+<tr><th>Ideal para</th><td class="pla">Decoración, figuras, soportes y llaveros</td><td>Piezas expuestas al calor o al exterior</td></tr>
+</tbody></table></div>
+
+<p class="sub">Dudas comunes sobre el PLA</p>
+<div class="faq">
+<details class="rv"><summary>¿Mi pieza se va a deshacer con el tiempo?</summary><p>No en uso normal. Bajo techo, lejos del calor y la humedad extrema, una pieza de PLA dura años. Solo se degrada cuando se juntan calor alto, humedad y microorganismos, como en una planta de compostaje.</p></details>
+<details class="rv"><summary>¿Puedo botarla al jardín o a la basura para que se degrade?</summary><p>No es lo ideal. En tierra, basura común o mar el PLA se degrada muy lentamente. Mejor reutilízalo, regálalo o llévalo a compostaje industrial si hay uno en tu zona.</p></details>
+<details class="rv"><summary>¿“Biodegradable” y “compostable” son lo mismo?</summary><p>No exactamente. Biodegradable es que los microorganismos pueden descomponerlo; compostable es que lo hace en un plazo y bajo condiciones controladas. El PLA es compostable en instalaciones industriales.</p></details>
+<details class="rv"><summary>¿Es mejor para el ambiente que el plástico de petróleo?</summary><p>Tiene ventajas claras: viene de recursos renovables y puede compostarse. Pero el mayor beneficio ambiental es comprar solo lo que usarás y alargar su vida, y eso lo hace la impresión 3D bajo pedido.</p></details>
+</div>
+</div></section>
+
+<section id="galeria"><div class="wrap">
+<span class="eb">Galería</span><h2>Así se ven las piezas impresas en PLA</h2>
+<p class="lead">Fotos reales de lo que imprimimos. Toca una foto para verla en grande y fíjate en las capas finas que forman cada pieza.</p>
+<div class="gal" id="gal"></div>
+<p style="margin-top:20px"><a class="btn" href="#catalogo">Ver todo el catálogo</a></p>
 </div></section>
 
 <section id="envios" class="alt-bg"><div class="wrap">
@@ -733,7 +847,12 @@ $("grid").className="grid"+(view==="list"?" list":"");$("clr").hidden=!(cat!=="T
 $("pf2").querySelectorAll("[data-pf]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.pf===priceF));$("pf2").querySelectorAll("[data-vw]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.vw===view))}
 $("promo").onclick=e=>{const b=e.target.closest("button");if(!b)return;SFX.click();if(b.dataset.pcat){cat=b.dataset.pcat;animNext=true;renderChips();renderGrid()}else if(b.dataset.qv2)openQV(b.dataset.qv2)};
 $("pf2").onclick=e=>{const b=e.target.closest("button");if(!b)return;SFX.click();if(b.id==="clr"){cat="Todo";qs="";$("q").value="";priceF="";favOnly=false;$("favonly").setAttribute("aria-pressed",false);renderChips()}else if("pf" in b.dataset)priceF=b.dataset.pf;else if(b.dataset.vw)view=b.dataset.vw;animNext=true;renderGrid()};
-function renderGrid(){lastG=null;adm();fillSel();extras();const list=lst(),an=animNext;animNext=false;
+function renderGal(){const L=PRODUCTS.filter(p=>imgs[p.id]),sig=L.map(p=>p.id+p.n+(imgs[p.id]||"").length).join("|");if(renderGal.s===sig)return;renderGal.s=sig;$("gal").innerHTML=L.map(p=>`<figure class="gf"><img src="${imgs[p.id]}" alt="${p.n}" loading="lazy"><figcaption>${p.n}</figcaption></figure>`).join("")}
+const DG={ind:{t:"Compostaje industrial",v:92,x:"Con unos 58–60 °C, mucha humedad y microorganismos, suele degradarse en pocos meses. Es el mejor final para una pieza de PLA."},cas:{t:"Compost casero",v:30,x:"Casi nunca llega a la temperatura necesaria, así que el proceso es mucho más lento y puede tardar años."},tie:{t:"Tierra o basura común",v:14,x:"Sin el calor y la humedad adecuados casi no avanza. Botar PLA en la tierra no es una buena forma de reciclarlo."},mar:{t:"Mar o agua",v:6,x:"Se degrada muy lentamente. Ningún plástico debe terminar en el mar, tampoco el PLA."}};
+function dgShow(k){const d=DG[k];$("dgi").style.width=d.v+"%";$("dgo").innerHTML=`<b>${d.t}</b><span>${d.x}</span>`;$("dgb").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.dg===k))}
+$("dgb").onclick=e=>{const b=e.target.closest("button");if(b){SFX.click();dgShow(b.dataset.dg)}};setTimeout(()=>dgShow("ind"),60);
+$("gal").addEventListener("click",e=>{const im=e.target.closest("img");if(im){SFX.click();openZoom(im.src)}});
+function renderGrid(){renderGal();lastG=null;adm();fillSel();extras();const list=lst(),an=animNext;animNext=false;
 $("cnt").textContent=`Mostrando ${list.length} de ${PRODUCTS.length} productos`;$("empty").hidden=list.length>0;
 $("grid").innerHTML=list.map((p,n)=>{sel[p.id]=sel[p.id]||"azul";const ck=sel[p.id],q=qtyM[p.id]||1,pct=p.o?Math.round((1-p.p/p.o)*100):0;
 return gh(p)+`<article class="prod" style="--c:${glow[ck]};${an?`animation-delay:${Math.min(n,12)*45}ms`:"animation:none"}"><div class="thumb${imgs[p.id]?" has":""}"${imgs[p.id]?` style="--im:url('${imgs[p.id]}')"`:""}>${imgs[p.id]?`<img src="${imgs[p.id]}" alt="${p.n}">`:shape(p,ck,158)}${p.c.includes("ofertas")?`<span class="badge">Oferta${pct?` -${pct}%`:""}</span>`:p.c.includes("nuevo")?`<span class="badge n">Nuevo</span>`:""}<button type="button" class="fav" data-fav="${p.id}" aria-pressed="${favs.has(p.id)}" aria-label="Favorito">♥</button><button type="button" class="qvbtn" data-qv="${p.id}">Vista rápida</button>${canEdit?`<div class="otools"><button type="button" class="edit ed" data-ed="${p.id}">✎ Editar</button><button type="button" class="edit" data-edit="${p.id}">📷 Foto</button><button type="button" class="edit del" data-del="${p.id}">🗑 Eliminar</button></div>`:""}</div>
@@ -801,7 +920,7 @@ const chat=$("chat"),msgs=$("msgs");let hist=[],sample=null,busy=false;
 function say(t,w){const d=document.createElement("div");d.className="m "+w;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
 const robot=()=>`<svg viewBox="0 0 90 90" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#b9c2d6"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#9aa4bb"/></linearGradient></defs><line x1="45" y1="4" x2="45" y2="13" stroke="#fff" stroke-width="3"/><circle cx="45" cy="5" r="4" fill="#d91023"><animate attributeName="opacity" values="1;.3;1" dur="1.2s" repeatCount="indefinite"/></circle><rect x="22" y="13" width="46" height="32" rx="13" fill="url(#rg)"/><rect x="27" y="19" width="36" height="19" rx="8" fill="#0a1a5c"/><circle cx="37" cy="27" r="4" fill="#6cf0ff"/><circle cx="53" cy="27" r="4" fill="#6cf0ff"/><path d="M39 33q6 4 12 0" stroke="#6cf0ff" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="17" y="22" width="5" height="12" rx="2" fill="#d91023"/><rect x="68" y="22" width="5" height="12" rx="2" fill="#d91023"/><rect x="31" y="46" width="28" height="9" rx="4" fill="#dfe4f0"/><rect x="12" y="52" width="66" height="32" rx="4" fill="#c98a4a" stroke="#7a4d1d" stroke-width="2"/><rect x="40" y="52" width="10" height="32" fill="#f4d9a8"/><rect x="12" y="52" width="66" height="6" fill="#a06a30"/><text x="45" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="#5a3410" font-family="Manrope,sans-serif">3D</text><circle cx="14" cy="62" r="6" fill="url(#rg)"/><circle cx="76" cy="62" r="6" fill="url(#rg)"/></svg>`;
 $("fab").innerHTML=robot()+"<span>IA</span>";$("rb").innerHTML=robot();
-const OPTS=[["Filamentos","#filamentos"],["Catálogo","#catalogo"],["Por qué 3D","#porque"],["Envíos","#envios"],["Pedido personalizado","#personalizado"],["Juego stickman","#juego"],["Naves astrales","#naves"],["Buscar filamentos","#buscar"],["Filament Zombies","#zombies"]];
+const OPTS=[["Filamentos","#filamentos"],["Catálogo","#catalogo"],["Por qué 3D","#porque"],["Por qué PLA","#pla"],["Galería","#galeria"],["Envíos","#envios"],["Pedido personalizado","#personalizado"],["Juego stickman","#juego"],["Naves astrales","#naves"],["Buscar filamentos","#buscar"],["Filament Zombies","#zombies"]];
 $("qr").innerHTML=OPTS.map(o=>`<button type="button" data-go="${o[1]}">${o[0]}</button>`).join("");
 $("qr").onclick=e=>{const b=e.target.closest("button");if(!b)return;chat.classList.remove("open");document.querySelector(b.dataset.go).scrollIntoView({behavior:"smooth"})};
 let greeted=false;
